@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darren A. Zuniega | Full-Stack Developer</title>
+  <meta name="description" content="Darren A. Zuniega is a junior full-stack developer building responsive, scalable, and production-ready digital systems with Flutter, Laravel, PHP, MySQL, and Docker.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash__content">
+      <div class="splash__icons" aria-hidden="true">
+        <span>&lt;/&gt;</span>
+        <span>API</span>
+        <span>DB</span>
+      </div>
+      <h1>Welcome To My <span>Portfolio Website</span></h1>
+      <p>Darren A. Zuniega</p>
+    </div>
+  </div>
+
+  <div class="site-bg" aria-hidden="true">
+    <span class="glow glow--one"></span>
+    <span class="glow glow--two"></span>
+    <span class="glow glow--three"></span>
+    <span class="grid-layer"></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Darren A. Zuniega portfolio home">Darren.dev</a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-controls="navMenu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="eyebrow">Ready to Build Production Systems</span>
+          <p class="owner-name">Darren A. Zuniega</p>
+          <h1 id="hero-title">Full-Stack <span>Developer</span></h1>
+          <p class="type-line" aria-label="Full-Stack Developer">
+            <span id="typewriter"></span><span class="cursor" aria-hidden="true"></span>
+          </p>
+          <p class="hero__text">I build clean, responsive, and user-friendly web applications.</p>
+
+          <div class="hero__chips" aria-label="Main technologies">
+            <span>Flutter</span>
+            <span>Laravel</span>
+            <span>Docker</span>
+            <span>PHP</span>
+            <span>MySQL</span>
+          </div>
+
+          <div class="button-row">
+            <a class="btn btn--primary" href="#portfolio">View Project</a>
+            <a class="btn btn--ghost" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="socials" aria-label="Social links">
+            <a href="https://github.com/dar-python" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+            <a href="https://www.linkedin.com/in/darren-zuniega-b8192a1b7" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">IN</a>
+            <a href="https://www.facebook.com/darren.xd.zuniega" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile">FB</a>
+            <a href="mailto:darren.zuniega2004@gmail.com" aria-label="Email Darren Zuniega">@</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="dev-illustration">
+            <svg viewBox="0 0 520 420" role="img">
+              <defs>
+                <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7c5cff"/>
+                  <stop offset="1" stop-color="#00d5ff"/>
+                </linearGradient>
+                <linearGradient id="phoneGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#1f255a"/>
+                  <stop offset="1" stop-color="#18d4ff"/>
+                </linearGradient>
+              </defs>
+              <path d="M118 302h250c16 0 30 13 30 30v8H88v-8c0-17 14-30 30-30Z" fill="#1c2250"/>
+              <rect x="130" y="95" width="250" height="176" rx="18" fill="#111734" stroke="#28e1ff" stroke-width="5"/>
+              <rect x="155" y="122" width="200" height="120" rx="10" fill="#0b1028"/>
+              <rect x="174" y="146" width="126" height="12" rx="6" fill="url(#screenGrad)" opacity=".95"/>
+              <rect x="174" y="174" width="92" height="9" rx="5" fill="#7c5cff"/>
+              <rect x="174" y="199" width="128" height="9" rx="5" fill="#2fdcff"/>
+              <rect x="174" y="224" width="78" height="9" rx="5" fill="#f0f4ff"/>
+              <rect x="77" y="120" width="90" height="74" rx="12" fill="#17204c" stroke="#30e0ff" stroke-width="4"/>
+              <path d="M95 156h45M95 172h32M95 140h58" stroke="#f0f4ff" stroke-width="7" stroke-linecap="round"/>
+              <rect x="352" y="178" width="70" height="132" rx="15" fill="url(#phoneGrad)" stroke="#5b6dff" stroke-width="5"/>
+              <circle cx="387" cy="240" r="26" fill="none" stroke="#dff9ff" stroke-width="8"/>
+              <path d="m374 240 10 10 19-25" fill="none" stroke="#dff9ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+              <g fill="none" stroke="#eaf1ff" stroke-width="13" stroke-linecap="round">
+                <path d="M88 236h-34M107 270l-24 24M145 285v34M183 270l24 24M202 236h34"/>
+              </g>
+              <circle cx="145" cy="236" r="43" fill="#111734" stroke="#f0f4ff" stroke-width="12"/>
+              <path d="M126 235 108 218m18 17-18 17m55-34 18 17m-18-17 18-17m-34-6-16 62" stroke="#30e0ff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+              <g fill="none" stroke="#f0f4ff" stroke-width="14" stroke-linecap="round">
+                <path d="M395 105h31M410 74v28M441 87l-22 22M462 122h-31M448 157l-22-22"/>
+              </g>
+              <circle cx="410" cy="122" r="34" fill="#13204b" stroke="#f0f4ff" stroke-width="12"/>
+              <path d="M64 97h60M44 124h80M64 151h60" stroke="#dff9ff" stroke-width="7" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="about-title">About Me</h2>
+          <p>Engineering practical systems from real-world requirements</p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__copy reveal">
+            <h3>Junior Full-Stack Developer focused on reliable digital systems.</h3>
+            <p>I am a Junior Full-Stack Developer focused on building responsive, scalable, and production-ready digital systems. My technical foundation covers web, mobile, backend APIs, databases, and containerized development environments.</p>
+            <p>I work with technologies such as Flutter, Laravel, PHP, MySQL, Firebase, and Docker to transform real-world requirements into clean and maintainable software solutions.</p>
+            <p>My approach combines engineering discipline with project management awareness, ensuring that every feature contributes to system stability, usability, and long-term maintainability.</p>
+            <div class="button-row">
+              <!-- TODO: Add Darren_Zuniega_CV_Public.pdf to this folder, then update this href to "Darren_Zuniega_CV_Public.pdf". -->
+              <a class="btn btn--primary" href="#" id="cvDownload" download>Download CV</a>
+              <a class="btn btn--ghost" href="#portfolio">View Featured Project</a>
+            </div>
+          </div>
+
+          <div class="avatar-wrap reveal">
+            <img src="download.png" onerror="this.onerror=null; this.src='downlaod.png';" alt="Portrait of Darren A. Zuniega" class="avatar">
+          </div>
+        </div>
+
+        <div class="stats-grid stats-grid--four reveal" aria-label="Portfolio statistics">
+          <article class="stat-card">
+            <span class="stat-card__icon">&lt;/&gt;</span>
+            <strong>6</strong>
+            <p>Projects Built</p>
+            <small>Practical systems and web solutions</small>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__icon">[]</span>
+            <strong>3</strong>
+            <p>Certificates</p>
+            <small>Validated technical learning</small>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__icon">@</span>
+            <strong>2</strong>
+            <p>Years Learning Experience</p>
+            <small>Focused development practice</small>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__icon">10+</span>
+            <strong>10+</strong>
+            <p>Technologies Used</p>
+            <small>Across frontend, backend, data, and deployment</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="portfolio-title">Portfolio Showcase</h2>
+          <p>Explore my featured project, certifications, and technical expertise.</p>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Portfolio categories">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" aria-controls="projects-panel" id="projects-tab" data-tab="projects">Projects</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="certificates-panel" id="certificates-tab" data-tab="certificates">Certificates</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="stack-panel" id="stack-tab" data-tab="stack">Tech Stack</button>
+        </div>
+
+        <div class="tab-panel active" id="projects-panel" role="tabpanel" aria-labelledby="projects-tab" data-panel="projects">
+          <article class="featured-project reveal">
+            <div class="featured-project__visual project-thumb thumb--marketplace">
+              <span>LNU</span>
+            </div>
+
+            <div class="featured-project__content">
+              <div class="project-meta">
+                <span class="status-pill">Active Development</span>
+                <span>Role: Full-Stack Developer</span>
+                <span>Created: February 20, 2026</span>
+                <span>Last Updated: May 14, 2026</span>
+              </div>
+              <h3>LNU Student Square</h3>
+              <p>A Flutter and Laravel-based student marketplace platform for Leyte Normal University. It supports student verification, admin moderation, marketplace listings, REST API integration, and Dockerized deployment on AWS EC2.</p>
+
+              <div class="project-tags" aria-label="Project technology stack">
+                <span>Flutter</span>
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Docker</span>
+                <span>Nginx</span>
+                <span>AWS EC2</span>
+                <span>GitHub Actions</span>
+              </div>
+
+              <div class="card-actions featured-actions">
+                <a href="https://github.com/dar-python/lnu-student-square" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">GitHub Repository</a>
+                <a href="http://15.134.250.146/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Deployment Preview</a>
+                <button type="button" class="btn btn--ghost details-btn" data-project="0">Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="tab-panel" id="certificates-panel" role="tabpanel" aria-labelledby="certificates-tab" data-panel="certificates" hidden>
+          <div class="certificate-grid">
+            <article class="certificate-card">
+              <span>01</span>
+              <h3>Web Development</h3>
+              <p>Frontend fundamentals, responsive interfaces, semantic structure, and browser-based interaction patterns.</p>
+            </article>
+            <article class="certificate-card">
+              <span>02</span>
+              <h3>Application Development</h3>
+              <p>System workflows, user-facing features, and practical software implementation discipline.</p>
+            </article>
+            <article class="certificate-card">
+              <span>03</span>
+              <h3>Systems Development</h3>
+              <p>Backend structure, databases, client-server behavior, and maintainable project organization.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="stack-panel" role="tabpanel" aria-labelledby="stack-tab" data-panel="stack" hidden>
+          <div class="stack-sections">
+            <article class="stack-card">
+              <h3>Frontend</h3>
+              <div class="tech-grid tech-grid--compact">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Flutter</span>
+                <span>Bootstrap</span>
+              </div>
+            </article>
+            <article class="stack-card">
+              <h3>Backend</h3>
+              <div class="tech-grid tech-grid--compact">
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>REST API Development</span>
+              </div>
+            </article>
+            <article class="stack-card">
+              <h3>Database</h3>
+              <div class="tech-grid tech-grid--compact">
+                <span>MySQL</span>
+                <span>Firebase</span>
+              </div>
+            </article>
+            <article class="stack-card">
+              <h3>DevOps / Deployment</h3>
+              <div class="tech-grid tech-grid--compact">
+                <span>Docker</span>
+                <span>XAMPP</span>
+              </div>
+            </article>
+            <article class="stack-card">
+              <h3>Tools</h3>
+              <div class="tech-grid tech-grid--compact">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Postman</span>
+                <span>Figma</span>
+                <span>Canva</span>
+              </div>
+            </article>
+            <article class="stack-card">
+              <h3>Concepts</h3>
+              <div class="tech-grid tech-grid--compact">
+                <span>REST API</span>
+                <span>Authentication</span>
+                <span>CRUD Systems</span>
+                <span>MVC Architecture</span>
+                <span>Responsive Design</span>
+                <span>Database Normalization</span>
+                <span>Client-Server Architecture</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="education section section--tight" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="education-title">Education</h2>
+          <p>Academic foundation aligned with practical systems development.</p>
+        </div>
+
+        <article class="education-card reveal">
+          <div>
+            <span class="eyebrow">Leyte Normal University</span>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p>3rd Year College</p>
+          </div>
+          <div class="education-focus">
+            <h4>Relevant Focus</h4>
+            <p>Web Development, Application Development, Systems Development, Networking, and Client-Server Architecture.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="services-title">Services</h2>
+          <p>I can build responsive websites, admin dashboards, CRUD systems, API-integrated applications, and database-driven platforms using modern development practices.</p>
+        </div>
+
+        <div class="services-grid reveal">
+          <article class="service-card"><h3>Frontend Development</h3><p>Responsive pages and clean user interfaces for web and application workflows.</p></article>
+          <article class="service-card"><h3>Backend API Development</h3><p>Laravel and PHP API logic for structured, maintainable system behavior.</p></article>
+          <article class="service-card"><h3>Admin Dashboard Development</h3><p>Operational interfaces for managing users, content, records, and reports.</p></article>
+          <article class="service-card"><h3>CRUD System Development</h3><p>Create, read, update, and delete workflows backed by practical database design.</p></article>
+          <article class="service-card"><h3>Database Design</h3><p>MySQL structure, relationships, normalization, and data-driven application planning.</p></article>
+          <article class="service-card"><h3>Responsive UI Implementation</h3><p>Layouts that adapt cleanly across desktop, tablet, and mobile screens.</p></article>
+          <article class="service-card service-card--wide"><h3>Docker-Based Development Setup</h3><p>Containerized local development environments for consistent project setup and deployment preparation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="contact-title">Contact Me</h2>
+          <p>For project collaboration, development work, or technical discussions, send a message or connect through my public profiles.</p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card reveal">
+            <h3>Get in Touch</h3>
+            <p>Have a project or system idea to discuss? Send a message and I will get back to you.</p>
+            <form id="contactForm" novalidate>
+              <div class="field">
+                <label for="contactName">Name</label>
+                <input type="text" id="contactName" name="contactName" placeholder="Your Name" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" name="contactEmail" placeholder="Your Email" autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="contactMessage" rows="6" placeholder="Your Message"></textarea>
+              </div>
+              <button class="btn btn--primary btn--full" type="submit">Send Message</button>
+              <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+            </form>
+          </article>
+
+          <article class="contact-card reveal">
+            <h3>Public Links</h3>
+            <p>Use these links to review my work or contact me directly.</p>
+            <div class="contact-links">
+              <a href="mailto:darren.zuniega2004@gmail.com">Email</a>
+              <a href="https://github.com/dar-python" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/darren-zuniega-b8192a1b7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://www.facebook.com/darren.xd.zuniega" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+
+            <h3 class="comments-title">Comments</h3>
+            <form id="commentForm" novalidate>
+              <div class="field">
+                <label for="commentName">Name</label>
+                <input type="text" id="commentName" name="commentName" placeholder="Enter your name" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="commentMessage">Message</label>
+                <textarea id="commentMessage" name="commentMessage" rows="5" placeholder="Write your message here..."></textarea>
+              </div>
+              <div class="field">
+                <label for="commentPhoto">Profile Photo <span>(optional UI only)</span></label>
+                <label class="upload-ui" for="commentPhoto">
+                  <input type="file" id="commentPhoto" name="commentPhoto" accept="image/*">
+                  <span>Choose Profile Photo</span>
+                  <small id="fileName">Stored comments do not upload files</small>
+                </label>
+              </div>
+              <button class="btn btn--primary btn--full" type="submit">Post Comment</button>
+              <p class="form-status" id="commentStatus" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="comments-list" id="commentsList" aria-live="polite"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Darren A. Zuniega - Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" type="button" aria-label="Close project details" data-close-modal>&times;</button>
+      <div class="modal__header">
+        <span class="eyebrow">Project Details</span>
+        <h2 id="modalTitle">Project title</h2>
+        <div id="modalDescription" class="modal-description">Project description</div>
+        <div class="modal-meta" aria-label="Project status and timeline">
+          <span id="modalStatus">Status</span>
+          <span id="modalRole">Role</span>
+          <div id="modalTimeline"></div>
+        </div>
+        <div class="modal-actions">
+          <a class="btn btn--ghost" id="modalGithub" href="https://github.com/dar-python/lnu-student-square" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          <a class="btn btn--primary" id="modalDemo" href="http://15.134.250.146/" target="_blank" rel="noopener noreferrer">Deployment Preview</a>
+        </div>
+      </div>
+
+      <div class="modal__content">
+        <section class="modal-box" aria-labelledby="featuresTitle">
+          <h3 id="featuresTitle">Key Features</h3>
+          <ul id="modalFeatures"></ul>
+        </section>
+
+        <section class="modal-box" aria-labelledby="responsibilitiesTitle">
+          <h3 id="responsibilitiesTitle">Responsibilities</h3>
+          <ul id="modalResponsibilities"></ul>
+        </section>
+
+        <section class="modal-box" aria-labelledby="techTitle">
+          <h3 id="techTitle">Technologies Used</h3>
+          <div class="modal-tags" id="modalTech"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
